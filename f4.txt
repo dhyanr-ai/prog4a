@@ -1,0 +1,9 @@
+a=8
+b=10
+c=12
+x=a-b
+y=b-c
+z=c-a
+print[x]
+print[y]
+print[z]
